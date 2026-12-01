@@ -15,7 +15,7 @@ int main()
             count = 1;
         
             int alreadyprinted = 0;
-            for(j=0; j<i; j++)
+            for(j=0; j<i; j++) //checks all characters before index i
             {
                 if(str[i]==str[j])
                 {
@@ -26,7 +26,7 @@ int main()
 
         if(alreadyprinted == 0)
         {
-            for(j=i+1; j<len; j++)
+            for(j=i+1; j<len; j++) //check the rest of the string after i
             {
                 if(str[i] == str[j])
                 {
