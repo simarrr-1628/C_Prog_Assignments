@@ -21,10 +21,10 @@ int main()
         scanf("%d", &e[i].id);
 
         printf("Enter name : ");
-        scanf("%d", e[i].name);
+        scanf("%s", e[i].name);
 
         printf("Enter sal : ");
-        scanf("%d", &e[i].sal);
+        scanf("%f", &e[i].sal);
         
     }
 
